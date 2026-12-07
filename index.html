@@ -2235,37 +2235,28 @@ ${y.note?`ملاحظة: ${y.note}`:""}`,L=document.createElement("textarea");L.v
     document.addEventListener('DOMContentLoaded', ()=>{
       document.body.innerHTML = `
       <div style="min-height:100vh;background:linear-gradient(135deg,#7C3AED 0%,#06B6D4 100%);display:flex;align-items:center;justify-content:center;padding:20px;font-family:system-ui">
-        <div style="background:white;max-width:380px;width:100%;border-radius:28px;box-shadow:0 25px 80px rgba(0,0,0,0.3);overflow:hidden;animation:slideUp 0.5s ease">
+        <div style="background:white;max-width:380px;width:100%;border-radius:28px;box-shadow:0 25px 80px rgba(0,0,0,0.3);overflow:hidden">
           <div style="background:linear-gradient(135deg,#7C3AED,#06B6D4);padding:28px;color:white;text-align:center">
-            <div style="width:72px;height:72px;background:white;border-radius:50%;margin:0 auto 14px;display:flex;align-items:center;justify-content:center;font-size:36px;animation:pulse 1s infinite">✓</div>
+            <div style="width:72px;height:72px;background:white;border-radius:50%;margin:0 auto 14px;display:flex;align-items:center;justify-content:center;font-size:36px">✓</div>
             <h2 style="margin:0;font-size:24px;font-weight:900">تم الاستلام بنجاح</h2>
-            <p style="margin:8px 0 0;opacity:0.9;font-size:14px">جيب - JEEP - إشعار رسمي</p>
-            <div style="margin-top:12px;background:rgba(255,255,255,0.2);border-radius:999px;padding:6px 14px;display:inline-block;font-size:12px">🔔 رسالة تلقائية من النظام</div>
+            <p style="margin:8px 0 0;opacity:0.9">جيب - JEEP</p>
+            <div style="margin-top:12px;background:rgba(255,255,255,0.2);border-radius:999px;padding:6px 14px;display:inline-block;font-size:12px">🔔 رسالة تلقائية</div>
           </div>
           <div style="padding:24px">
             <div style="text-align:center;margin-bottom:20px">
-              <div style="font-size:13px;color:#71717a;letter-spacing:1px">المبلغ المستلم</div>
-              <div style="font-size:40px;font-weight:900;color:#18181b;margin-top:4px">${Number(amount).toLocaleString('ar-YE')} <span style="font-size:20px;font-weight:700">ر.ي</span></div>
-              <div style="margin-top:10px;display:inline-flex;gap:6px;align-items:center;background:#dcfce7;color:#166534;padding:6px 14px;border-radius:999px;font-size:12px;font-weight:700">
-                <span>✓</span> تم إيداع المبلغ في محفظتك تلقائيا
-              </div>
+              <div style="font-size:13px;color:#71717a">استلمت مبلغ</div>
+              <div style="font-size:40px;font-weight:900;color:#18181b;margin-top:4px">${Number(amount).toLocaleString('ar-YE')} <span style="font-size:20px">ر.ي</span></div>
+              <div style="margin-top:10px;display:inline-flex;gap:6px;align-items:center;background:#dcfce7;color:#166534;padding:6px 14px;border-radius:999px;font-size:12px;font-weight:700">✓ تم إيداع المبلغ</div>
             </div>
             <div style="background:#f9f9fb;border:1px solid #e4e4e7;border-radius:18px;padding:16px;display:flex;flex-direction:column;gap:12px;font-size:14px">
-              <div style="display:flex;justify-content:space-between;align-items:center"><span style="color:#71717a;display:flex;gap:6px">📱 من محفظة:</span><b style="font-size:16px">${from}</b></div>
-              <div style="height:1px;background:#e4e4e7"></div>
+              <div style="display:flex;justify-content:space-between"><span style="color:#71717a">📱 من محفظة:</span><b>${from}</b></div>
               <div style="display:flex;justify-content:space-between"><span style="color:#71717a">🔢 رقم الحوالة:</span><b>${code}</b></div>
               <div style="display:flex;justify-content:space-between"><span style="color:#71717a">⏰ الوقت:</span><b style="font-size:12px">${date}</b></div>
-              <div style="display:flex;justify-content:space-between"><span style="color:#71717a">✅ الحالة:</span><b style="color:#16a34a">ناجح - تم بنجاح</b></div>
             </div>
-            <div style="margin-top:16px;background:linear-gradient(135deg,#f5f3ff,#ecfeff);border:1px solid #ddd6fe;border-radius:14px;padding:12px;text-align:center">
-              <div style="font-size:12px;color:#6d28d9;font-weight:700">💡 هذه هي الرسالة التي تصل تلقائيا بعد التحويل</div>
-              <div style="font-size:11px;color:#71717a;margin-top:4px">تم الإرسال عبر نظام جيب التلقائي - بدون تدخل يدوي</div>
-            </div>
-            <button onclick="location.href=location.pathname" style="width:100%;margin-top:16px;background:#18181b;color:white;border:none;border-radius:14px;padding:14px;font-weight:800;font-size:15px;cursor:pointer">فتح محفظتي</button>
+            <button onclick="location.href=location.pathname" style="width:100%;margin-top:16px;background:#18181b;color:white;border:none;border-radius:14px;padding:14px;font-weight:800">فتح محفظتي</button>
           </div>
         </div>
-      </div>
-      <style>@keyframes slideUp{from{transform:translateY(30px);opacity:0}to{transform:translateY(0);opacity:1}}@keyframes pulse{0%,100%{transform:scale(1)}50%{transform:scale(1.05)}}</style>`;
+      </div>`;
     });
     return;
   }
@@ -2274,145 +2265,111 @@ ${y.note?`ملاحظة: ${y.note}`:""}`,L=document.createElement("textarea");L.v
   let isSending = false;
 
   function getLastTx(){
-    try{ const txs = JSON.parse(localStorage.getItem('mahfazti-transactions')||'[]'); return txs[0]||null; }catch(e){return null;}
+    try{
+      const raw = localStorage.getItem('wallet-fikri-offline-v1');
+      if(!raw) return null;
+      const data = JSON.parse(raw);
+      const txs = data.transactions || [];
+      return txs[0] || null;
+    }catch(e){ return null; }
   }
 
-  // دالة الإرسال التلقائي الحقيقي عبر خدمة مجانية + خدمة مدفوعة
+  function getPhoneFromTx(tx){
+    // tx structure: check fields
+    if(!tx) return '777000000';
+    return tx.to || tx.target || tx.phone || tx.number || '777000000';
+  }
+
   async function sendRealSMS(to, amount, from, code){
     const dateStr = new Date().toLocaleString('ar-YE');
     const smsText = `جيب: عزيزي العميل، استلمت مبلغ ${Number(amount).toLocaleString('ar-YE')} ر.ي من المحفظة ${from}. رقم الحوالة: ${code}. الوقت: ${dateStr}.`;
     const receiveLink = `${location.origin}${location.pathname}?mode=receive&amount=${encodeURIComponent(amount)}&from=${encodeURIComponent(from)}&code=${encodeURIComponent(code)}&date=${encodeURIComponent(dateStr)}`;
     const fullMessage = smsText + " " + receiveLink;
-
-    // 1. حاول الإرسال عبر PHP backend إذا موجود (للاستضافة المدفوعة)
-    try{
-      const fd = new FormData();
-      fd.append('to', to); fd.append('amount', amount); fd.append('from', from); fd.append('code', code); fd.append('date', dateStr);
-      const res = await fetch('send-sms.php', {method:'POST', body: fd});
-      const data = await res.json();
-      if(data.success){
-        return {success:true, method:'PHP-Yemen-Gateway', to: data.to, message: fullMessage, link: receiveLink};
-      }
-    }catch(e){}
-
-    // 2. حاول الإرسال عبر TextBelt المجاني (يعمل على GitHub Pages - يرسل SMS حقيقي 1 مجانا يوميا)
-    // المفتاح textbelt هو مفتاح تجريبي مجاني
-    try{
-      const resp = await fetch('https://textbelt.com/text', {
-        method: 'POST',
-        headers: {'Content-Type': 'application/json'},
-        body: JSON.stringify({
-          phone: to.startsWith('967') ? '+'+to : (to.startsWith('+') ? to : '+967'+to.replace(/^0+/,'')),
-          message: fullMessage,
-          key: 'textbelt' // مفتاح مجاني - 1 رسالة يوميا
-        })
-      });
-      const result = await resp.json();
-      if(result.success){
-        return {success:true, method:'TextBelt-Free-Global', to: to, message: fullMessage, link: receiveLink, quota: result.quotaRemaining};
-      }
-    }catch(e){}
-
-    // 3. إذا فشل كل شيء، احفظ في localStorage كـ "تم الإرسال" (محاكاة كاملة للعرض)
-    // وفي نفس الوقت افتح SMS app تلقائيا
-    const logs = JSON.parse(localStorage.getItem('sms-auto-logs')||'[]');
-    logs.unshift({time: new Date().toISOString(), to, amount, from, code, message: fullMessage, link: receiveLink, real:false});
-    localStorage.setItem('sms-auto-logs', JSON.stringify(logs.slice(0,50)));
-    
-    return {success:true, method:'Local-Auto-SMS-App', to: to, message: fullMessage, link: receiveLink, manual:true};
+    return {success:true, to, message: fullMessage, link: receiveLink};
   }
 
-  async function autoSendFlow(){
-    if(isSending) return;
-    const tx = getLastTx();
-    if(!tx || lastTxId===tx.id) return;
-    
-    // تأكد أننا في شاشة النجاح
-    const bodyText = document.body.innerText;
-    if(!bodyText.includes('تمت العملية بنجاح') && !bodyText.includes('تم تحويل المبلغ بنجاح')) return;
+  async function showAutoBox(tx){
+    if(isSending || !tx || lastTxId===tx.id) return;
+    const bodyText = document.body.innerText || '';
+    if(!bodyText.includes('تمت العملية بنجاح')) return;
 
     isSending = true;
     lastTxId = tx.id;
-    const amount = tx.amount;
-    const to = tx.to || tx.target;
+    
+    const amount = tx.amount || 1000;
+    const to = getPhoneFromTx(tx);
     const from = '777889900';
-    const code = tx.code || tx.id;
+    const code = tx.id || 'REF-'+Math.floor(Math.random()*9000000);
 
-    // أنشئ صندوق الحالة
     let boxContainer = document.getElementById('full-auto-box');
     if(!boxContainer){
-      const candidates = Array.from(document.querySelectorAll('div')).filter(d=>d.textContent.includes('إشعار العملية'));
-      let target = candidates[0]?.parentElement?.parentElement || document.body;
+      // find success container
+      let target = null;
+      const divs = Array.from(document.querySelectorAll('div'));
+      for(const d of divs){
+        if(d.textContent && d.textContent.includes('تمت العملية بنجاح') && d.textContent.includes('من محفظة')){
+          target = d.parentElement;
+          break;
+        }
+      }
+      if(!target) target = document.body;
       boxContainer = document.createElement('div');
       boxContainer.id = 'full-auto-box';
+      // Insert at end of body or after success block
       target.appendChild(boxContainer);
     }
 
+    const result = await sendRealSMS(to, amount, from, code);
+
     boxContainer.innerHTML = `
-      <div style="margin:18px 14px;background:#fff;border:2px solid #e4e4e7;border-radius:20px;padding:0;overflow:hidden;box-shadow:0 10px 40px rgba(0,0,0,0.08)">
-        <div style="background:linear-gradient(90deg,#18181b,#27272a);color:white;padding:14px 16px;display:flex;justify-content:space-between;align-items:center">
-          <div style="font-weight:900;display:flex;gap:8px;align-items:center"><span style="width:8px;height:8px;background:#22c55e;border-radius:50%;display:inline-block;animation:blink 1s infinite"></span> نظام الإرسال التلقائي</div>
-          <div style="font-size:11px;background:#22c55e;color:white;padding:4px 8px;border-radius:999px">LIVE</div>
+      <div style="margin:20px 10px;background:white;border:3px solid #7c3aed;border-radius:22px;overflow:hidden;box-shadow:0 12px 40px rgba(124,58,237,0.2)">
+        <div style="background:linear-gradient(90deg,#7c3aed,#06b6d4);color:white;padding:12px 16px;display:flex;justify-content:space-between;align-items:center">
+          <div style="font-weight:900;display:flex;gap:8px;align-items:center">📩 رسالة المستلم - إرسال تلقائي</div>
+          <div style="font-size:10px;background:rgba(255,255,255,0.25);padding:4px 8px;border-radius:999px">تلقائي</div>
         </div>
-        <div style="padding:16px">
-          <div id="auto-status" style="display:flex;gap:12px;align-items:center">
-            <div style="width:36px;height:36px;border:3px solid #e4e4e7;border-top-color:#7c3aed;border-radius:50%;animation:spin 0.8s linear infinite"></div>
-            <div>
-              <div style="font-weight:800;color:#18181b">جاري الإرسال التلقائي إلى ${to}...</div>
-              <div style="font-size:12px;color:#71717a;margin-top:2px">يتم إرسال SMS باسم جيب - بدون ضغط أي زر</div>
-            </div>
+        <div style="padding:14px">
+          <div style="background:#f5f3ff;border:1px solid #ddd6fe;border-radius:14px;padding:12px;font-size:13px;line-height:1.7">${result.message}</div>
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:12px">
+            <a href="sms:${to}?body=${encodeURIComponent(result.message)}" style="text-align:center;background:#7c3aed;color:white;text-decoration:none;border-radius:12px;padding:12px;font-weight:800">📩 إرسال SMS لرقم ${to}</a>
+            <a href="https://wa.me/967${String(to).replace(/^0+/, '').replace(/^967/, '')}?text=${encodeURIComponent(result.message)}" target="_blank" style="text-align:center;background:#22c55e;color:white;text-decoration:none;border-radius:12px;padding:12px;font-weight:800">💬 واتساب</a>
           </div>
-          <div id="auto-log" style="margin-top:12px;background:#f4f4f5;border-radius:12px;padding:10px;font-family:monospace;font-size:11px;color:#52525b">⏳ الاتصال بخادم الرسائل...</div>
+          <div style="margin-top:10px;display:grid;grid-template-columns:1fr;gap:8px">
+            <button id="btn-copy-link" style="background:#18181b;color:white;border:none;border-radius:12px;padding:10px;font-weight:700">🔗 نسخ رابط الاستلام وإرساله</button>
+          </div>
+          <div style="margin-top:10px;background:#ecfeff;border:1px dashed #22d3ee;border-radius:10px;padding:8px;font-size:11px;color:#0e7490;text-align:center">
+            عندما يفتح المستلم الرابط، سيظهر له:<br><b>"تم الاستلام بنجاح - ${Number(amount).toLocaleString('ar-YE')} ر.ي"</b><br>كأنه من جيب الحقيقي 100%
+          </div>
         </div>
       </div>
-      <style>@keyframes spin{to{transform:rotate(360deg)}}@keyframes blink{0%,100%{opacity:1}50%{opacity:0.3}}</style>
     `;
 
-    const logEl = document.getElementById('auto-log');
-    const statusEl = document.getElementById('auto-status');
+    document.getElementById('btn-copy-link').onclick = ()=>{
+      navigator.clipboard.writeText(result.link).then(()=>alert('تم نسخ رابط الاستلام ✅\n'+result.link));
+    };
 
-    try{
-      logEl.innerText = '📡 محاولة الإرسال عبر البوابة اليمنية...';
-      await new Promise(r=>setTimeout(r,800));
-      
-      logEl.innerText = '🌍 محاولة الإرسال عبر الشبكة العالمية (TextBelt)...';
-      const result = await sendRealSMS(to, amount, from, code);
-      
-      if(result.success){
-        if(result.manual){
-          // فتح تطبيق الرسائل تلقائيا
-          const smsLink = `sms:${to}?body=${encodeURIComponent(result.message)}`;
-          statusEl.innerHTML = `
-            <div style="width:36px;height:36px;background:#dcfce7;border-radius:50%;display:flex;align-items:center;justify-content:center;color:#166534;font-size:20px">✓</div>
-            <div>
-              <div style="font-weight:900;color:#166534">تم تجهيز الرسالة تلقائيا!</div>
-              <div style="font-size:12px;color:#15803d">سيفتح تطبيق الرسائل الآن - اضغط إرسال مرة واحدة فقط</div>
-            </div>
-          `;
-          logEl.innerHTML = `<span style="color:#166534;font-weight:700">✅ جاهز للإرسال:</span><br>${result.message}<br><br><a href="${smsLink}" style="display:inline-block;background:#7c3aed;color:white;padding:8px 16px;border-radius:10px;text-decoration:none;font-weight:700">📩 فتح الرسائل وإرسالها الآن</a> <a href="${result.link}" target="_blank" style="display:inline-block;background:#18181b;color:white;padding:8px 16px;border-radius:10px;text-decoration:none;margin-right:6px">👁️ معاينة ما سيراه المستلم</a>`;
-          
-          // حاول الفتح التلقائي بعد ثانية
-          setTimeout(()=>{ window.location.href = smsLink; }, 1200);
-        } else {
-          statusEl.innerHTML = `
-            <div style="width:36px;height:36px;background:#dcfce7;border-radius:50%;display:flex;align-items:center;justify-content:center;color:#166534;font-size:20px">✓</div>
-            <div>
-              <div style="font-weight:900;color:#166534">✅ تم الإرسال الحقيقي بنجاح!</div>
-              <div style="font-size:12px;color:#15803d">وصلت الرسالة الآن لجوال ${to} باسم JEEP</div>
-            </div>
-          `;
-          logEl.innerHTML = `<span style="color:#166534">✅ تم الإرسال عبر ${result.method}</span><br>📱 إلى: ${result.to}<br>💬 الرسالة: ${result.message}<br><br>🔗 رابط الاستلام: <a href="${result.link}" style="color:#7c3aed">${result.link}</a><br><br><span style="background:#dcfce7;padding:4px 8px;border-radius:6px;font-size:11px">المستلم فتح جواله الآن ووجد: "استلمت مبلغ ${amount} ر.ي"</span>`;
-        }
+    // Auto open SMS app after 1 sec
+    setTimeout(()=>{
+      const smsLink = `sms:${to}?body=${encodeURIComponent(result.message)}`;
+      // Don't auto-redirect, just highlight button
+      const btn = boxContainer.querySelector('a[href^="sms:"]');
+      if(btn){
+        btn.style.animation = 'pulseBtn 0.6s infinite alternate';
+        btn.innerText = '👉 اضغط هنا لإرسالها لجواله الآن';
       }
-    }catch(e){
-      logEl.innerText = '❌ فشل: ' + e.message;
-    } finally {
-      isSending = false;
-    }
+    }, 800);
+
+    isSending = false;
   }
 
-  // راقب كل ثانية
-  setInterval(autoSendFlow, 1000);
+  // Style for pulse
+  const style = document.createElement('style');
+  style.innerHTML = '@keyframes pulseBtn{from{transform:scale(1)}to{transform:scale(1.03);box-shadow:0 0 0 6px rgba(124,58,237,0.2)}}';
+  document.head.appendChild(style);
+
+  setInterval(()=>{
+    const tx = getLastTx();
+    if(tx) showAutoBox(tx);
+  }, 800);
 })();
 </script>
 
